@@ -1,8 +1,21 @@
-# AI 视频提示词与工作流仓库
+# 全网最全 AI 视频提示词与工作流仓库（持续更新）
+
+> **更新状态：持续更新中** · 持续收录真正有用、有出处、可复用的 AI 视频提示词、工作流和代理技能。
 
 一个面向创作者与 AI 代理的中文知识库，收录可复用的 AI 视频提示词、通用工作流、模型适配说明和有出处的创作者案例。
 
-本仓库的重点不是堆积“神奇咒语”，而是把一条视频从创意、资产、分镜、关键帧、运动、声音到剪辑的决策过程整理成可以重复执行、检查和改进的 Skill。
+本仓库的重点不是堆积“神奇咒语”，而是把一条视频从创意、资产、分镜、关键帧、运动、声音到剪辑的决策过程整理成可以重复执行、检查和改进的技能（Skill）。
+
+## 为什么称为“最全仓库”
+
+这里的“最全”不只是提示词数量多，而是覆盖一条 AI 视频从开始到成片的完整生产链：
+
+- 创意、剧本、分镜、角色资产、场景资产、关键帧、运动、对白、音效、剪辑和广告生产。
+- 文生视频、图生视频、首尾帧、参考素材、多镜头和音视频一体生成。
+- 通用方法、题材工作流、模型适配、创作者教程、外部开源技能和许可审计。
+- 官方规则、作者公开分享、用户提供摘要和本仓库推导分开标记，不用来源不明的数量冒充完整度。
+
+仓库会不断加入新的优质博主教程、提示词案例、模型官方指南和通用技能，同时修正过时参数与失效链接。
 
 ## 快速入口
 
@@ -20,7 +33,7 @@
 | 奶龙进入经典名画 | [`create-nailong-masterpiece-prompts`](skills/create-nailong-masterpiece-prompts/SKILL.md) |
 | 第一人称亲情催泪短片 | [`create-first-person-tearjerker-videos`](skills/create-first-person-tearjerker-videos/SKILL.md) |
 
-完整 Skill 清单见 [`catalog/skills.md`](catalog/skills.md)，创作者与教程来源见 [`catalog/creators-and-tutorials.md`](catalog/creators-and-tutorials.md)，模型官方指南见 [`models/README.md`](models/README.md)。
+完整技能清单见 [`catalog/skills.md`](catalog/skills.md)，创作者与教程来源见 [`catalog/creators-and-tutorials.md`](catalog/creators-and-tutorials.md)，模型官方指南见 [`models/README.md`](models/README.md)。
 
 ## 仓库结构
 
@@ -43,15 +56,23 @@ schemas/     提示词与来源记录格式
 
 证据状态、授权规则和收录字段详见 [`CONTRIBUTING.md`](CONTRIBUTING.md)。
 
-## 如何使用 Skill
+## 如何使用技能
 
-把某个 `skills/<名称>/` 文件夹放入支持 Skill 的代理环境，或直接要求代理读取其中的 `SKILL.md`。例如：
+把某个 `skills/<名称>/` 文件夹放入支持技能规范的代理环境，或直接要求代理读取其中的 `SKILL.md`。例如：
 
 ```text
-Use $write-ai-video-shot-prompts to turn this storyboard into image-to-video prompts.
+使用 $write-ai-video-shot-prompts 把这份分镜转换为图生视频提示词。
 ```
 
-每个 Skill 的主文件只保留执行步骤，详细模板与检查表放在同目录的 `references/` 中。
+每个技能的主文件只保留执行步骤，详细模板与检查表放在同目录的 `references/` 中。
+
+## 持续更新计划
+
+- 持续收录国内外优秀 AI 视频创作者及其公开教程。
+- 持续增加广告、短剧、动画、电影、音乐视频和知识视频工作流。
+- 跟随模型版本更新提示词适配规则，并标记过时内容。
+- 对社区提交进行来源、许可和实际可用性审计。
+- 逐步补充带生成结果、模型版本和失败记录的实测案例。
 
 ## 许可
 

@@ -38,7 +38,7 @@
 
 不要把某个模型的专有标签写进通用模板。需要时在 `models/` 或 Skill 的适配参考中提供映射。
 
-## 新增 Skill
+## 新增技能（Skill）
 
 - 文件夹名和 `name` 使用小写连字符，最好以动词开头。
 - `SKILL.md` 的 YAML 头部只含 `name` 和 `description`。

@@ -14,7 +14,7 @@
 ## 1. 人物资产卡
 
 ```markdown
-# Character [character_id@version]
+# 角色 [character_id@version]
 
 - 叙事身份：[身份]
 - 年龄范围：[范围]
@@ -35,7 +35,7 @@
 ## 2. 第一人称身体局部卡
 
 ```markdown
-# POV Body [pov_body_id@version]
+# 第一人称身体局部 [pov_body_id@version]
 
 - 左手：[肤色、手型、指甲、疤痕、戒指]
 - 右手：[肤色、手型、指甲、疤痕、戒指]
@@ -50,7 +50,7 @@
 ## 3. 场景资产卡
 
 ```markdown
-# Scene [scene_id@version]
+# 场景 [scene_id@version]
 
 - 地点与时间：[地点、季节、时段]
 - 平面关系：[门、窗、桌、座位、通道]

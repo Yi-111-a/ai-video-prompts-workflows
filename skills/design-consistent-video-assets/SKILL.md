@@ -3,7 +3,7 @@ name: design-consistent-video-assets
 description: 为 AI 视频、动画短片和连续镜头项目设计通用的前置图片资产体系，包括视觉规则、角色标准图、表情与服装模块、道具拆解、场景母版、构图草图、关键帧提示词、运动描述和一致性验收。Use when planning image-first video production, reducing character or scene drift, creating reusable reference packs, converting story concepts into consistent still frames, or preparing image-to-video shot briefs without depending on a specific generation product.
 ---
 
-# Design Consistent Video Assets
+# 设计一致的 AI 视频图片资产
 
 先建立可复用的图片资产，再制作镜头。把不可变化的身份与美术规则锁定为资产，把每个镜头允许变化的构图、动作和情绪留给生成过程。
 

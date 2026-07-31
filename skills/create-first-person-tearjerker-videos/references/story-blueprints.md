@@ -63,7 +63,7 @@
 ## 4. 第一人称视角契约
 
 ```markdown
-# POV Contract
+# 第一人称视角契约
 
 - 模式：[visual-pov / narrated-first-person / memory-hybrid]
 - “我”是谁：[身份与年龄]
