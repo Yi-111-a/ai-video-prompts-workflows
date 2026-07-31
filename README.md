@@ -32,6 +32,7 @@
 | 把提示词改写给不同模型 | [`adapt-prompts-across-video-models`](skills/adapt-prompts-across-video-models/SKILL.md) |
 | 奶龙进入经典名画 | [`create-nailong-masterpiece-prompts`](skills/create-nailong-masterpiece-prompts/SKILL.md) |
 | 第一人称亲情催泪短片 | [`create-first-person-tearjerker-videos`](skills/create-first-person-tearjerker-videos/SKILL.md) |
+| 人生副本/剧本人生视频 | [`create-life-simulation-videos`](skills/create-life-simulation-videos/SKILL.md) |
 
 完整技能清单见 [`catalog/skills.md`](catalog/skills.md)，创作者与教程来源见 [`catalog/creators-and-tutorials.md`](catalog/creators-and-tutorials.md)，模型官方指南见 [`models/README.md`](models/README.md)。
 

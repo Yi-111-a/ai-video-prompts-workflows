@@ -18,6 +18,20 @@ sources:
     evidence_status: user-supplied-summary
     used_by:
       - skills/create-first-person-tearjerker-videos
+  - id: douyin-life-simulation-reality-pressure
+    creator: unknown
+    url: https://www.douyin.com/user/MS4wLjABAAAA9QIATKN-Uz-3GsB747VRrMLXKAaXS8O7Kc1ZS9bN0KsktD2R9nv_tqXXL5e2WLK2?from_tab_name=main&modal_id=7643122481640901939
+    evidence_status: user-supplied-summary
+    accessed: 2026-07-31
+    used_by:
+      - skills/create-life-simulation-videos
+  - id: douyin-life-simulation-addiction-warning
+    creator: unknown
+    url: https://www.douyin.com/user/MS4wLjABAAAA9QIATKN-Uz-3GsB747VRrMLXKAaXS8O7Kc1ZS9bN0KsktD2R9nv_tqXXL5e2WLK2?from_tab_name=main&modal_id=7635884455999196442
+    evidence_status: user-supplied-summary
+    accessed: 2026-07-31
+    used_by:
+      - skills/create-life-simulation-videos
   - id: veo-3-1-official-guide
     creator: Google Cloud
     url: https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1

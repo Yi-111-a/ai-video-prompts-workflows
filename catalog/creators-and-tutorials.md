@@ -10,8 +10,9 @@
 | Mx-Shell | [《丧尸清道夫》图片资产工作流](https://www.bilibili.com/video/BV1qJ7C6cEfS) | 类型骨架、角色三视图、模块资产、场景母版、关键帧锚点 | 已封装为通用图片资产 Skill |
 | 泽央 zeyang | [奶龙创作规范相关教程](https://www.bilibili.com/video/BV11Egh6oEzb) | IP 锁定、名画结构改编、单动作镜头、首尾帧 | 已封装题材 Skill，后续可继续抽象 |
 | 大老湿gg | [AI 催泪短片教程](https://www.bilibili.com/video/BV1EgL76WE9b) | 第一人称视角、三幕情绪、人物场景锁、分层音频 | 已封装第一人称情感 Skill |
+| 抖音人生副本案例（创作者名待核验） | [现实压力案例](https://www.douyin.com/user/MS4wLjABAAAA9QIATKN-Uz-3GsB747VRrMLXKAaXS8O7Kc1ZS9bN0KsktD2R9nv_tqXXL5e2WLK2?from_tab_name=main&modal_id=7643122481640901939) · [成瘾警示案例](https://www.douyin.com/user/MS4wLjABAAAA9QIATKN-Uz-3GsB747VRrMLXKAaXS8O7Kc1ZS9bN0KsktD2R9nv_tqXXL5e2WLK2?from_tab_name=main&modal_id=7635884455999196442) | 第二人称人生递进、逐句分镜、批量图片、旁白和图文剪辑 | 已封装为通用人生副本视频 Skill；页面内容未逐帧核验 |
 
-以上三项的细节最初来自用户提供的总结，证据状态为 `user-supplied-summary`；链接和创作者页面可访问不等于逐句内容已经视频转录核对。
+以上四组案例的细节最初来自用户提供的总结，证据状态为 `user-supplied-summary`；链接和创作者页面可访问不等于逐句内容已经视频转录核对。
 
 ## 值得继续封装
 

@@ -16,6 +16,13 @@
 
 以上内容最初依据用户提供的详细摘要整理；未逐句核对视频的部分在对应来源文件标记为 `user-supplied-summary`。
 
+## 用户提供的抖音人生副本案例
+
+- 现实压力人生副本案例：https://www.douyin.com/user/MS4wLjABAAAA9QIATKN-Uz-3GsB747VRrMLXKAaXS8O7Kc1ZS9bN0KsktD2R9nv_tqXXL5e2WLK2?from_tab_name=main&modal_id=7643122481640901939
+- 成瘾警示人生副本案例：https://www.douyin.com/user/MS4wLjABAAAA9QIATKN-Uz-3GsB747VRrMLXKAaXS8O7Kc1ZS9bN0KsktD2R9nv_tqXXL5e2WLK2?from_tab_name=main&modal_id=7635884455999196442
+
+用于抽象第二人称沉浸叙事、人生阶段递进、逐句分镜、图片批次、旁白主时钟和图文剪辑。当前无法通过网页读取器逐帧访问，创作者名和制作细节保持待核验，证据状态为 `user-supplied-summary`。
+
 ## 公开开源项目
 
 以下项目仅在其许可允许的范围内用于研究结构和方法；本仓库没有直接批量复制其正文：

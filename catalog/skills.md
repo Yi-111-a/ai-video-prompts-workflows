@@ -25,5 +25,6 @@
 |---|---|
 | [`create-nailong-masterpiece-prompts`](../skills/create-nailong-masterpiece-prompts/SKILL.md) | 用户提供的泽央视频摘要，经本仓库通用化 |
 | [`create-first-person-tearjerker-videos`](../skills/create-first-person-tearjerker-videos/SKILL.md) | 用户提供的大老湿gg视频摘要，经本仓库通用化 |
+| [`create-life-simulation-videos`](../skills/create-life-simulation-videos/SKILL.md) | 用户提供的两个抖音人生副本案例摘要，经事实、合规和自动化抽象 |
 
 题材技能可以包含更具体的叙事和美术规则，但不能把某个平台的按钮、私有标签或当前参数写成通用前提。

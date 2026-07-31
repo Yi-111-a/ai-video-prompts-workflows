@@ -1,0 +1,4 @@
+interface:
+  display_name: "人生副本视频工作流"
+  short_description: "把主题转成沉浸式人生副本文案、分镜图、旁白和完整剪辑方案"
+  default_prompt: "使用 $create-life-simulation-videos 把这个主题制作成完整的人生副本视频方案。"
