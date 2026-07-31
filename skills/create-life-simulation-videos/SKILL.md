@@ -11,6 +11,7 @@ description: 把婚恋、职场、校园、成长、选择、现实困境或警�
 
 - 设计主题、文案、人生阶段和逐句分镜时，读取 [references/story-and-shot-templates.md](references/story-and-shot-templates.md)。
 - 参考现实债务压力类长文的结构、物件反转、分镜拆分和事实修订时，读取 [references/reference-script-analysis.md](references/reference-script-analysis.md)。
+- 把用户提供的逐条镜头清单整理为场景、主镜头、插入镜头和后期界面层时，读取 [references/reference-shot-list-analysis.md](references/reference-shot-list-analysis.md)。
 - 生成图片、旁白、图文时间线和后期说明时，读取 [references/visual-audio-editing.md](references/visual-audio-editing.md)。
 - 搭建自动或半自动流水线时，读取 [references/automation-blueprint.md](references/automation-blueprint.md)。
 - 决定是否进入下一阶段时，读取 [references/quality-gates.md](references/quality-gates.md)。

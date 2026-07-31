@@ -9,7 +9,7 @@
 
 - 原始链接：https://www.douyin.com/user/MS4wLjABAAAA9QIATKN-Uz-3GsB747VRrMLXKAaXS8O7Kc1ZS9bN0KsktD2R9nv_tqXXL5e2WLK2?from_tab_name=main&modal_id=7643122481640901939
 - 用户摘要主题：高额彩礼、住房与家庭债务压力的人生副本。
-- 用户随后提供了完整参考文案；仓库只保留结构分析，不复制全文。分析见 [reference-script-analysis.md](reference-script-analysis.md)。
+- 用户随后提供了完整参考文案和逐条分镜清单；仓库只保留结构分析，不复制全文。文案分析见 [reference-script-analysis.md](reference-script-analysis.md)，分镜生产分析见 [reference-shot-list-analysis.md](reference-shot-list-analysis.md)。
 
 案例 2：人生副本成瘾警示叙事
 
