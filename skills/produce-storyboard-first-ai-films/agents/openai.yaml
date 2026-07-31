@@ -1,0 +1,4 @@
+interface:
+  display_name: "分镜优先 AI 影片制作"
+  short_description: "把故事转成视觉圣经、分镜、资产、镜头生产清单和可剪辑成片计划"
+  default_prompt: "Use $produce-storyboard-first-ai-films to turn this story concept into a production-ready AI film plan."

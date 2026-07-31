@@ -1,0 +1,4 @@
+interface:
+  display_name: "参考视频逆向拆解"
+  short_description: "用时间码和证据拆解参考视频，并转化为保持原创距离的复用机制"
+  default_prompt: "Use $reverse-engineer-reference-videos to analyze this reference and derive an original production template."

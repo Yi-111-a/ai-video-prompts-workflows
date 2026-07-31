@@ -1,0 +1,45 @@
+snapshot_date: 2026-07-31
+sources:
+  - id: mx-shell-zombie-cleaner-assets
+    creator: Mx-Shell
+    url: https://www.bilibili.com/video/BV1qJ7C6cEfS
+    evidence_status: user-supplied-summary
+    used_by:
+      - skills/design-consistent-video-assets
+  - id: zeyang-nailong-rules
+    creator: 泽央 zeyang
+    url: https://www.bilibili.com/video/BV11Egh6oEzb
+    evidence_status: user-supplied-summary
+    used_by:
+      - skills/create-nailong-masterpiece-prompts
+  - id: emotional-short-tutorial
+    creator: 大老湿gg
+    url: https://www.bilibili.com/video/BV1EgL76WE9b
+    evidence_status: user-supplied-summary
+    used_by:
+      - skills/create-first-person-tearjerker-videos
+  - id: veo-3-1-official-guide
+    creator: Google Cloud
+    url: https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1
+    evidence_status: official
+    accessed: 2026-07-31
+  - id: runway-gen4-official-guide
+    creator: Runway
+    url: https://help.runwayml.com/hc/en-us/articles/39789879462419-Gen-4-Video-Prompting-Guide
+    evidence_status: official
+    accessed: 2026-07-31
+  - id: runway-i2v-official-guide
+    creator: Runway
+    url: https://help.runwayml.com/hc/en-us/articles/48324313115155-Image-to-Video-Prompting-Guide
+    evidence_status: official
+    accessed: 2026-07-31
+  - id: adobe-firefly-video-prompt-guide
+    creator: Adobe
+    url: https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-video/writing-effective-text-prompts-for-video-generation.html
+    evidence_status: official
+    accessed: 2026-07-31
+  - id: ltx-video-official
+    creator: Lightricks
+    url: https://github.com/Lightricks/LTX-Video
+    evidence_status: official
+    accessed: 2026-07-31

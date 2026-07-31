@@ -1,0 +1,4 @@
+interface:
+  display_name: "跨模型视频提示适配"
+  short_description: "依据官方能力把通用镜头规格改写为不同视频模型可用的提示词版本"
+  default_prompt: "Use $adapt-prompts-across-video-models to convert this generic shot prompt for the target video model."

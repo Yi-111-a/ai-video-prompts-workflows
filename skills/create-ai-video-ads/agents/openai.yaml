@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 视频广告制作"
+  short_description: "从真实产品声明到分镜、镜头提示、声音、CTA 与可控测试的广告工作流"
+  default_prompt: "Use $create-ai-video-ads to develop evidence-based AI video ad concepts and a production-ready storyboard."

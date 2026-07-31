@@ -1,0 +1,4 @@
+interface:
+  display_name: "转录稿驱动视频剪辑"
+  short_description: "从时间码转录稿生成精选、纸面剪辑、时间线、字幕、补画面和质量检查"
+  default_prompt: "Use $edit-video-from-transcript to build a concise paper edit and edit decision list from this transcript."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "奶龙名画提示词"
+  short_description: "生成角色稳定、动作流畅且风格统一的奶龙名画短片提示词"
+  default_prompt: "Use $create-nailong-masterpiece-prompts to design a consistent Nailong classic-art short video prompt set."

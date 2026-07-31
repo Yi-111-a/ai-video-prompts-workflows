@@ -1,0 +1,4 @@
+interface:
+  display_name: "第一人称催泪视频工作流"
+  short_description: "创作视角统一、情绪克制、角色稳定的第一人称催泪短片"
+  default_prompt: "Use $create-first-person-tearjerker-videos to design a restrained first-person emotional short video workflow."

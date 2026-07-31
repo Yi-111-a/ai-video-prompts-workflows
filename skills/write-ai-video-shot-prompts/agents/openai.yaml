@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 视频单镜头提示词"
+  short_description: "将分镜意图改写为可执行、可检查、便于迭代的单镜头视频提示词"
+  default_prompt: "Use $write-ai-video-shot-prompts to turn this shot idea into a precise AI video prompt."

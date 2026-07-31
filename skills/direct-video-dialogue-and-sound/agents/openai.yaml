@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 视频对白与声音导演"
+  short_description: "规划对白、口型、环境声、动作音效、音乐与后期分轨的完整声音方案"
+  default_prompt: "Use $direct-video-dialogue-and-sound to design dialogue and sound cues for this AI video scene."

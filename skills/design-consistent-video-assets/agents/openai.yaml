@@ -1,0 +1,4 @@
+interface:
+  display_name: "一致性视频图片资产设计"
+  short_description: "为连续镜头构建可复用的角色、场景、道具和关键帧图片资产体系"
+  default_prompt: "Use $design-consistent-video-assets to plan reusable image assets for an AI video project."
