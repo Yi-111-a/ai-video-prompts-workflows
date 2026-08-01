@@ -12,6 +12,8 @@ description: 把婚恋、职场、校园、成长、选择、现实困境或警�
 - 设计主题、文案、人生阶段和逐句分镜时，读取 [references/story-and-shot-templates.md](references/story-and-shot-templates.md)。
 - 参考现实债务压力类长文的结构、物件反转、分镜拆分和事实修订时，读取 [references/reference-script-analysis.md](references/reference-script-analysis.md)。
 - 把用户提供的逐条镜头清单整理为场景、主镜头、插入镜头和后期界面层时，读取 [references/reference-shot-list-analysis.md](references/reference-shot-list-analysis.md)。
+- 反推长篇、跨年龄、章节化人生副本成片的制作流程时，读取 [references/reference-longform-life-video-analysis.md](references/reference-longform-life-video-analysis.md)。
+- 参考已核验高热作品的标题、开头、因果链、年龄时间线、视觉语法，或把长篇结构压缩成 60 秒样片时，读取 [references/reference-popular-life-video-patterns.md](references/reference-popular-life-video-patterns.md)。
 - 生成图片、旁白、图文时间线和后期说明时，读取 [references/visual-audio-editing.md](references/visual-audio-editing.md)。
 - 搭建自动或半自动流水线时，读取 [references/automation-blueprint.md](references/automation-blueprint.md)。
 - 决定是否进入下一阶段时，读取 [references/quality-gates.md](references/quality-gates.md)。
@@ -59,8 +61,9 @@ description: 把婚恋、职场、校园、成长、选择、现实困境或警�
 
 从下列骨架选择一种：
 
-- **现实压力链**：日常愿望 → 选择/约束 → 成本累积 → 关系或生活变化 → 克制收束。
-- **年龄时间线**：触发点 → 习惯形成 → 阶段转折 → 长期后果 → 回望或改变机会。
+- **现实压力链**：具体选择 → 短期体面或回报 → 固定成本显现 → 日常被侵蚀 → 突发事件击穿 → 更昂贵的补救 → 克制收束。
+- **年龄时间线**：青年起点 → 若干明确年龄节点 → 自由与代价交替 → 晚年回望或改变机会。
+- **关系微变化**：外部安排或偶遇 → 共同生活小动作 → 信任增加 → 误解或代价 → 关系重新定义。
 - **选择分叉**：同一起点 → 两个选择 → 不同代价 → 对照结尾。
 - **成长修复**：困境 → 反复失败 → 获得支持 → 小行动 → 不完美但真实的改善。
 

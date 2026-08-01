@@ -2,21 +2,33 @@
 
 ## 用户提供的抖音案例
 
-证据状态：`user-supplied-summary`  
-整理日期：2026-07-31
+证据状态：`mixed-user-material-and-direct-page-verification`
+整理日期：2026-08-01
 
 案例 1：人生副本现实压力叙事
 
 - 原始链接：https://www.douyin.com/user/MS4wLjABAAAA9QIATKN-Uz-3GsB747VRrMLXKAaXS8O7Kc1ZS9bN0KsktD2R9nv_tqXXL5e2WLK2?from_tab_name=main&modal_id=7643122481640901939
 - 用户摘要主题：高额彩礼、住房与家庭债务压力的人生副本。
 - 用户随后提供了完整参考文案和逐条分镜清单；仓库只保留结构分析，不复制全文。文案分析见 [reference-script-analysis.md](reference-script-analysis.md)，分镜生产分析见 [reference-shot-list-analysis.md](reference-shot-list-analysis.md)。
+- 详情页核验：作品时长 08:02；页面显示获赞 24.5 万、评论 2.3 万、收藏 3.1 万、分享 21.5 万，发布时间为 2026-05-24。
 
-案例 2：人生副本成瘾警示叙事
+案例 2：长篇跨年龄警示叙事
 
 - 原始链接：https://www.douyin.com/user/MS4wLjABAAAA9QIATKN-Uz-3GsB747VRrMLXKAaXS8O7Kc1ZS9bN0KsktD2R9nv_tqXXL5e2WLK2?from_tab_name=main&modal_id=7635884455999196442
-- 用户摘要主题：以年龄阶段呈现强迫性色情内容使用造成的生活影响；要求画面非露骨。
+- 页面核验：账号“剧本人生”，作品标为“第 2 集：《色情成瘾者的一生》”，页面时长 08:49。
+- 页面列出 8 个章节：00:07 初试、01:13 上瘾、02:10 沦陷、03:13 另一面、04:18 欲望变大、05:30 崩塌的婚姻、06:33 囚禁在像素里的失败者、07:38 最后的光亮。
+- 可见画面采用横屏二维扁平卡通、粗黑描边、简化人物与道具、冷色屏幕光和大号白字黑描边字幕；弹窗内容被模糊处理。
+- 用户提供的参考标题是“玩游戏意外发现新世界”，并附完整旁白和 68 条分镜清单。文案为第二人称；清单按八段合计 68 条。
+- 成片结构反推与可复刻 SOP 见 [reference-longform-life-video-analysis.md](reference-longform-life-video-analysis.md)。
 
-当前网页读取器未能直接打开这两个抖音模态链接，因此没有逐帧核验账号名、原始旁白、画面、时长、互动量或制作工具。不得把用户摘要中的制作时间、平台参数、账号产量和“爆款”判断写成独立确认事实。
+案例 3：同账号高热作品对照
+
+- [贷款买恒大房、零首付买哪吒电车](https://www.douyin.com/video/7643726687942757683)：详情页时长 08:40，获赞 21.4 万。
+- [先婚后爱的人生](https://www.douyin.com/video/7665645230586105098)：详情页时长 09:28，获赞 18.2 万。
+- [一辈子不结婚的人生](https://www.douyin.com/video/7644502434647231771)：详情页时长 07:49，获赞 16.4 万；章节按 22、25、30、40、50、55、60、70 岁推进。
+- 结构对照、视觉语法与 60 秒压缩方法见 [reference-popular-life-video-patterns.md](reference-popular-life-video-patterns.md)。
+
+主页没有公开播放量。以上只能称为“未登录页面可见作品中的公开获赞较高样本”，不能称为账号播放量最高作品。所有案例都没有作者幕后教程，不能把反推的提示词、模型、配音或剪辑软件写成作者亲授工具链。
 
 ## 可确认的赛道背景
 
