@@ -22,6 +22,7 @@
 | Mickmumpitz | [Generate ENTIRE MOVIES with AI](https://www.youtube.com/watch?v=nTLuH-uRaZ8) · [个人站](https://mickmumpitz.ai/) | 分镜优先长片、镜头连续性、完整项目拆解 | 公开教程入口 |
 | Theoretically Media | [视频教程目录](https://theoreticallymedia.com/videos/) · [作品目录](https://theoreticallymedia.com/films/) | 模型选择、影视实验、生产选型 | 公开教程和作品页 |
 | Curious Refuge | [公开视频](https://curiousrefuge.com/videos) | AI 电影策划与公开教学大纲 | 只依据公开内容；付费课程不搬运 |
+| Giky API 开发者 | [产品预告片生成前的只读报价教程](https://github.com/agentskills/agentskills/discussions/700) | 先检查模型输入形态、时长和分辨率，再估算审批前预算 | `creator-published`；合成输入走公开目录校验，未生成样片或提交付费任务 |
 
 ## 优良提示词与方法来源
 
